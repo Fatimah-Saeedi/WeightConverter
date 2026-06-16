@@ -14,10 +14,10 @@ while True:
     if unit == "L":
         converted = round(weight/2.205, 2)
         print(f"your weight is {converted} kgs.")
-           
+
     elif unit == "K":
         converted = round(weight*2.205, 2)
         print(f"your weight is {converted} lbs.")
-        
+
     else:
-       print(f"{unit} is not a valid unit!")
+        print(f"{unit} is not a valid unit!")
